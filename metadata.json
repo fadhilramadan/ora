@@ -1,0 +1,6 @@
+{
+  "name": "ORA.",
+  "description": "The World, in Time. A quiet, precision world clock experience with interactive vector cartography, live solar terminator, and NTP-backed server time synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
